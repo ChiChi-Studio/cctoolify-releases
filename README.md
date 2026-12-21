@@ -1,7 +1,7 @@
 # CCToolify
 
 <p align="center">
-  <a href="https://cctoolify.com"><img src="assets/og-image.png" alt="CCToolify: Disk, Ports, Network and Local Proxy for Mac developers" width="800"></a>
+  <a href="https://cctoolify.com"><img src="assets/cctoolify-banner.png" alt="CCToolify for Mac: four dev tools in one Mac app. Smart Clean, Ports, Network and Local Proxy" width="800"></a>
 </p>
 
 CCToolify is a macOS toolkit for developers by ChiChi Studio. It frees disk space taken by developer caches, shows which apps hold your ports, lets you control which apps can reach the network, and records your apps' API calls through a local proxy so you can replay them in Postman or JMeter.
@@ -17,7 +17,7 @@ Open the DMG, drag CCToolify to Applications, then launch it. Builds are signed 
 ## Features
 
 - **Smart Clean**: finds caches and build leftovers from Xcode, simulators, Android, package managers and Docker. You choose what goes; deletes go to the Trash and can be undone, and data from running apps is skipped.
-- **Explore**: Folders and Largest Files views show where the rest of your disk space went.
+- **My Storage**: one whole-disk scan, two tabs. The Folder map shows your disk as a Treemap or an Icicle, coloured by folder or by age; Largest Files lists the biggest files. Open, show in Finder or move to the Trash from either.
 - **Listening Ports**: lists listening ports grouped by app, names Docker containers, and frees a port in one click.
 - **Network**: shows connections by app, applies allow and block rules, and can ask before new connections.
 - **Local Proxy**: shows the HTTP and HTTPS requests your apps send through it, with the app that sent each one. HTTPS is decrypted only for the hosts you choose, using a root certificate made on your Mac. Search, filter and inspect requests, and copy any of them as cURL. One switch makes it the macOS proxy, and the Connect menu sets up the terminal, the iOS Simulator and the Android Emulator.
